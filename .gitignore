@@ -1,0 +1,120 @@
+# ==========================
+# PYTHON BACKEND
+# ==========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python build artifacts
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Log files and temp data
+*.log
+logs/
+*.tmp
+*.temp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# SQLite or Postgres local files
+*.db
+*.sqlite3
+invoices.db
+
+# Uploads and generated data
+uploads/
+data/
+output/
+temp/
+cache/
+__cache__/
+
+# Model weights and OCR temp files
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Local configuration
+config.yaml
+.env
+.env.*
+.DS_Store
+
+# ==========================
+# REACT FRONTEND (voice-ui)
+# ==========================
+
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+.temporary/
+.cache/
+.next/
+out/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# SYSTEM & MISC
+# ==========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
+
+# Linux
+*~
+
+# ==========================
+# GIT & BACKUPS
+# ==========================
+*.bak
+*.old
+*.orig
+*.rej
